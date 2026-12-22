@@ -4,7 +4,7 @@ A fully responsive website that showcases my projects and experience.
 
 ## Link to Live Site
 
-- [Click here!](https://michellekaplan.dev)
+- [Click here!](https://michellekaplan7.github.io/portfolio/)
 
 ## Introduction
 
